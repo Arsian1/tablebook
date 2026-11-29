@@ -1,0 +1,17 @@
+{
+  "name": "tablebook",
+  "version": "1.0.0",
+  "description": "TableBook — сервис бронирования столиков в ресторане (frontend + backend, без внешних зависимостей)",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --no-warnings server/index.js",
+    "dev": "node --no-warnings --watch server/index.js",
+    "reset": "node -e \"require('fs').rmSync('data',{recursive:true,force:true})\"",
+    "test": "node --no-warnings --test test/*.test.js"
+  },
+  "license": "MIT"
+}

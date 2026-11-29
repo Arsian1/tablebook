@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TableBook — бронирование столиков</title>
+    <meta name="description" content="Выберите дату, время и столик на схеме зала ресторана «Сад»." />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="topbar">
+        <a class="logo" href="#/" aria-label="TableBook — на главную">tablebook</a>
+        <span class="tagline">Бронирование столиков</span>
+        <span class="venue" id="venue"></span>
+      </header>
+
+      <nav class="steps" id="steps" aria-label="Шаги бронирования"></nav>
+
+      <main id="app" aria-live="polite"></main>
+
+      <footer class="footer">
+        <span>TableBook · Хорошие встречи начинаются с места</span>
+        <span id="help">Нужна помощь?</span>
+      </footer>
+    </div>
+    <noscript>Для работы TableBook нужен включённый JavaScript.</noscript>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
